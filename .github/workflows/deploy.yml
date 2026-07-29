@@ -10,3 +10,4 @@ jobs:
     with:
       host: bijanprogrammer.com
       base-href: /
+    secrets: inherit
