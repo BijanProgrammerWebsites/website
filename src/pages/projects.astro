@@ -1,0 +1,19 @@
+---
+import "@styles/button.scss";
+import "@styles/main.scss";
+import "@styles/projects.scss";
+import "@styles/footer.scss";
+import "@styles/back-to-top.scss";
+
+import BackToTop from "@components/BackToTop.astro";
+
+import Layout from "@layouts/Layout.astro";
+import ProjectsSection from "@sections/Projects.astro";
+---
+
+<Layout>
+  <main>
+    <ProjectsSection />
+  </main>
+  <BackToTop />
+</Layout>
