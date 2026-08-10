@@ -1,4 +1,5 @@
 name: Deploy
+
 on:
   push:
     branches: [main]
@@ -8,6 +9,6 @@ jobs:
   deploy:
     uses: BijanProgrammerWebsites/hub/.github/workflows/deploy-astro.yml@master
     with:
-      host: bijanprogrammer.com
+      domain: bijanprogrammer.com
       base-href: /
     secrets: inherit
